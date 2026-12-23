@@ -20,4 +20,5 @@ models/**/*.joblib
 # Not part of the project
 ~$*
 *.docx
+AIML_EV Charging Demand Prediction and Usage Pattern Analysis .docx
 .github/modernize/
