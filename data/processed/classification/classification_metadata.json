@@ -1,0 +1,9 @@
+{
+    "target_name": "Demand_Category",
+    "class_mapping": {
+        "0": "Normal Demand",
+        "1": "High Demand"
+    },
+    "threshold_method": "Training median",
+    "demand_threshold": 14.2
+}
