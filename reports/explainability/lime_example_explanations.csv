@@ -1,0 +1,49 @@
+Model,Session,Rule,Weight,Effect
+regression,Low demand,User Past Avg Demand <= 14.96,-6.443696398397092,Lowers prediction
+regression,Low demand,Charger Past Avg Demand <= 12.84,-3.562598194765571,Lowers prediction
+regression,Low demand,User Past Session Frequency > 0.34,1.597128390425208,Raises prediction
+regression,Low demand,User Time Since Last Session > 2808.00,1.2407741648834003,Raises prediction
+regression,Low demand,ChargerType=0,-1.1256085528534445,Lowers prediction
+regression,Low demand,1408.00 < Charger Time Since Last Session <= 4401.25,0.9602189019015477,Raises prediction
+regression,Low demand,Time Period=Evening,0.6643576758851111,Raises prediction
+regression,Low demand,15.00 < Start Hour <= 18.00,-0.6325988111042063,Lowers prediction
+regression,Typical demand,User Past Avg Demand > 15.79,8.733774251171733,Raises prediction
+regression,Typical demand,11.00 < Start Hour <= 15.00,-3.2841422865900207,Lowers prediction
+regression,Typical demand,User Time Since Last Session <= 2615.50,-1.5917993443713363,Lowers prediction
+regression,Typical demand,ChargerType=0,-0.9746024163718395,Lowers prediction
+regression,Typical demand,12.84 < Charger Past Avg Demand <= 15.85,-0.8937122097713706,Lowers prediction
+regression,Typical demand,Time Period=Afternoon,-0.8908402727005864,Lowers prediction
+regression,Typical demand,User Past Session Frequency <= 0.30,-0.7899326718107663,Lowers prediction
+regression,Typical demand,User Past Avg Duration > 123.72,0.3672002419883657,Raises prediction
+regression,High demand,User Past Avg Demand > 15.79,8.41469051429325,Raises prediction
+regression,High demand,11.00 < Start Hour <= 15.00,-2.9169523892535283,Lowers prediction
+regression,High demand,User Time Since Last Session <= 2615.50,-1.5705395004450544,Lowers prediction
+regression,High demand,ChargerType=1,1.1728127714431402,Raises prediction
+regression,High demand,User Past Session Frequency > 0.34,1.163858147513905,Raises prediction
+regression,High demand,Time Period=Afternoon,-1.0454002698719898,Lowers prediction
+regression,High demand,1408.00 < Charger Time Since Last Session <= 4401.25,0.6737925025679053,Raises prediction
+regression,High demand,15.85 < Charger Past Avg Demand <= 20.94,0.6666188176984856,Raises prediction
+classification,Low demand,User Past Avg Demand <= 14.96,-0.2236347368853128,Lowers high-demand probability
+classification,Low demand,Charger Past Avg Demand <= 12.84,-0.12239080855680615,Lowers high-demand probability
+classification,Low demand,Time Period=Evening,0.0638822868037474,Raises high-demand probability
+classification,Low demand,ChargerType=0,-0.03900752021422086,Lowers high-demand probability
+classification,Low demand,User Time Since Last Session > 2808.00,0.031168296105901005,Raises high-demand probability
+classification,Low demand,15.00 < Start Hour <= 18.00,-0.01839162627002736,Lowers high-demand probability
+classification,Low demand,User Past Avg Duration > 123.72,0.012764621931994112,Raises high-demand probability
+classification,Low demand,Location=hotel,-0.012493657349339935,Lowers high-demand probability
+classification,Typical demand,User Past Avg Demand > 15.79,0.16077588848951288,Raises high-demand probability
+classification,Typical demand,Time Period=Afternoon,-0.060438045199743336,Lowers high-demand probability
+classification,Typical demand,ChargerType=0,-0.03673233006047766,Lowers high-demand probability
+classification,Typical demand,User Time Since Last Session <= 2615.50,-0.03645215317348009,Lowers high-demand probability
+classification,Typical demand,11.00 < Start Hour <= 15.00,-0.030956650854466937,Lowers high-demand probability
+classification,Typical demand,User Past Avg Duration > 123.72,0.02125123373836911,Raises high-demand probability
+classification,Typical demand,Charger Past Duration Available=1,0.017107848722338444,Raises high-demand probability
+classification,Typical demand,Charger History Available=1,-0.015396811973922724,Lowers high-demand probability
+classification,High demand,User Past Avg Demand > 15.79,0.15834270361620947,Raises high-demand probability
+classification,High demand,Time Period=Afternoon,-0.0642000234544464,Lowers high-demand probability
+classification,High demand,15.85 < Charger Past Avg Demand <= 20.94,0.05317283301834818,Raises high-demand probability
+classification,High demand,ChargerType=1,0.037109928945629006,Raises high-demand probability
+classification,High demand,User Time Since Last Session <= 2615.50,-0.03468788892862981,Lowers high-demand probability
+classification,High demand,11.00 < Start Hour <= 15.00,-0.026865164533005463,Lowers high-demand probability
+classification,High demand,Charger Past Duration Available=1,0.020370715627622476,Raises high-demand probability
+classification,High demand,Charger History Available=1,-0.017803568988015488,Lowers high-demand probability
