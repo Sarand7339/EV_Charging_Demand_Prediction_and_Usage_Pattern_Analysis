@@ -1,0 +1,13 @@
+{
+    "best_regression_model": "LightGBM",
+    "best_classification_model": "Random Forest",
+    "classification_has_probability": true,
+    "demand_threshold": 14.2,
+    "class_imbalance_ratio": 1.0013775527774909,
+    "train_records": 58114,
+    "test_records": 14729,
+    "split_cutoff": "2022-07-29 22:47:00",
+    "svm_training_sample": 15000,
+    "shap_sample_size": 500,
+    "built_at": "2026-12-23 12:18:47"
+}
